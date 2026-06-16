@@ -1,0 +1,6 @@
+{
+  "name": "Analisis Gelagat & Avatar Pelanggan AI",
+  "description": "Papan pemuka pintar masa nyata untuk menganalisis maklum balas, psikologi dan gelagat pelanggan, menjana avatar imej/suara AI, serta skrip jualan mesra media sosial.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
